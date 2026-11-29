@@ -19,7 +19,7 @@ export const brand = {
   headerName: true,
   domain: "homelyft.net",
   canonicalUrl: "https://homelyft.net",
-  phone: "+12282845200",
+  phone: "(228) 284-5200",
   phoneRaw: "+12282845200",
   hideMobileHeaderCall: false,
   // A2P/SMS-registration legal entity. When set, the estimate forms render
