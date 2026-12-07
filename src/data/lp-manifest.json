@@ -1,1 +1,88 @@
-[]
+[
+ {
+  "slug": "water-damage-restoration-gulfport-ms",
+  "variant": "v2",
+  "city": "Gulfport",
+  "state": "MS",
+  "intent": "city",
+  "h1": "Water Damage Restoration in Gulfport, MS",
+  "metaTitle": "Water Damage Restoration in Gulfport, MS | HomeLyft",
+  "metaDescription": "24/7 water damage restoration in Gulfport, MS. IICRC WRT and ASD certified, insurance documentation handled. Call HomeLyft Restoration now.",
+  "heroSubtitle": "Water in your home? We answer 24/7 to stop the water and start drying your Gulfport property.",
+  "serviceLabel": "Water Damage Restoration",
+  "bodyContent": {
+   "heading": "Stop the Water Before It Spreads",
+   "intro": "Water damage starts working on your home the moment it hits the structure. Within 24 hours drywall wicks moisture upward, and within 48 to 72 hours mold can begin to grow. Call HomeLyft Restoration Gulfport and our crew heads out to extract the water and dry your property to the IICRC S500 standard.",
+   "bullets": [
+    "Answering calls 24/7 across the Gulf Coast",
+    "IICRC WRT and ASD certified",
+    "Works with all insurance carriers",
+    "Written scope of work before any work begins"
+   ],
+   "callout": "Local and independently owned since 2004, with full service under one roof from the first call to the final rebuild."
+  },
+  "processSteps": [
+   {
+    "title": "Emergency Water Extraction",
+    "body": "Truck-mounted and portable extractors pull standing water from carpet, padding, hardwood, and structural cavities."
+   },
+   {
+    "title": "Moisture Mapping",
+    "body": "Thermal imaging and calibrated moisture meters find hidden water, and each loss is classified by category to set the scope."
+   },
+   {
+    "title": "Structural Drying",
+    "body": "Air movers and dehumidifiers sized to your space run around the clock until materials reach dry goals."
+   },
+   {
+    "title": "Daily Monitoring and Documentation",
+    "body": "Technicians return daily to log moisture readings and adjust equipment, creating the drying log your adjuster needs."
+   }
+  ],
+  "heroImageUrl": "/images/hero-bg.webp",
+  "featureImageUrl": "/images/services/water-damage-restoration.webp"
+ },
+ {
+  "slug": "fire-damage-restoration-gulfport-ms",
+  "variant": "v2",
+  "city": "Gulfport",
+  "state": "MS",
+  "intent": "city",
+  "h1": "Fire Damage Restoration in Gulfport, MS",
+  "metaTitle": "Fire Damage Restoration in Gulfport, MS | 24/7",
+  "metaDescription": "24/7 fire damage restoration in Gulfport, MS. Board-up, soot and smoke cleanup, odor treatment and insurance claim help. Call HomeLyft now.",
+  "heroSubtitle": "We answer 24/7. Our crew secures your home, cleans soot and smoke, and documents everything for your claim.",
+  "serviceLabel": "Fire Damage Restoration",
+  "bodyContent": {
+   "heading": "The fire is out. The damage isn't done.",
+   "intro": "In the hours after a fire, soot keeps moving through your ductwork and acidic residue starts etching fixtures and finishes. What happens in the first 24 to 72 hours decides how much of your home can be saved. Call HomeLyft Restoration Gulfport and our crew heads out to secure the property and start the recovery.",
+   "bullets": [
+    "Answering 24/7 across the Mississippi Gulf Coast",
+    "Local and independently owned since 2004",
+    "We work with all insurance carriers",
+    "Written scope of work before any work begins"
+   ],
+   "callout": "Don't run your HVAC or wipe soot with a wet cloth. Call us first and let the crew handle it."
+  },
+  "processSteps": [
+   {
+    "title": "Secure the property",
+    "body": "We board broken windows and doors, tarp roof damage and shut off utilities if needed to stop weather and entry."
+   },
+   {
+    "title": "Assess and document",
+    "body": "A technician walks every room, identifies soot types, maps smoke spread and photographs the loss for your insurance claim."
+   },
+   {
+    "title": "Pack out your belongings",
+    "body": "Salvageable contents are inventoried, packed and moved to a climate-controlled facility for cleaning and storage."
+   },
+   {
+    "title": "Clean, deodorize and clear",
+    "body": "We clean each surface with the right method, treat odor with thermal fogging or hydroxyl, clean the HVAC and do a final walkthrough."
+   }
+  ],
+  "heroImageUrl": "/images/hero-bg.webp",
+  "featureImageUrl": "/images/services/fire-damage-restoration.webp"
+ }
+]
