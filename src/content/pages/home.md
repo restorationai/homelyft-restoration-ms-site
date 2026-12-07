@@ -29,6 +29,8 @@ When water soaks through your drywall, smoke odor settles into every surface, or
 
 ## Why homeowners and property managers call us
 
+HomeLyft is full service under one roof. One local, independently owned company handles your job from the first call through the final rebuild, so you are not left coordinating a mitigation crew and a separate contractor.
+
 Certifications aren't just wall decorations, they tell you the technician walking into your home has been trained to a documented standard. HomeLyft holds IICRC certification as a firm, with individual technicians credentialed in Water Restoration (WRT), Structural Drying (ASD), Fire and Smoke Restoration (FSRT), and Applied Microbial Remediation (AMRT). The team is also EPA Lead-Safe Certified and OSHA trained, which is relevant any time work touches older construction, a common reality in Gulfport's housing stock.
 
 License number RO 2728 is on file with the state of Mississippi, and we work directly with most major insurance carriers. That means we document the loss with photos and written scope, communicate with your adjuster, and bill the carrier directly when possible, so you're not managing a paperwork crisis on top of a property crisis.
