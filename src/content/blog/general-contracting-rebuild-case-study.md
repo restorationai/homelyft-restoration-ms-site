@@ -64,4 +64,4 @@ If your property needs rebuilding after storm, water, or fire damage, request a 
 
 **About HomeLyft Restoration Gulfport**
 
-HomeLyft Restoration Gulfport is an IICRC-certified firm serving Gulfport, Mississippi and the surrounding Gulf Coast since 2022 (license RO 2728). Their crews handle general contracting and reconstruction alongside water damage restoration, fire damage restoration, mold remediation, storm damage restoration, and roofing across the region.
+HomeLyft Restoration Gulfport is an IICRC-certified firm serving Gulfport, Mississippi and the surrounding Gulf Coast since 2004 (license RO 2728). Their crews handle general contracting and reconstruction alongside water damage restoration, fire damage restoration, mold remediation, storm damage restoration, and roofing across the region.

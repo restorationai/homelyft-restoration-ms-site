@@ -112,7 +112,7 @@ Get a written scope before any work begins. A legitimate restoration company wil
 
 **About HomeLyft Restoration Gulfport**
 
-HomeLyft Restoration Gulfport is an IICRC-certified firm serving Gulfport, Biloxi, Long Beach, Pass Christian, and communities across the Mississippi Gulf Coast since 2022 (license RO 2728). The company holds IICRC certifications in Water Damage Restoration (WRT), Applied Structural Drying (ASD), Mold Remediation (AMRT), and Fire and Smoke Restoration (FSRT), and is EPA Lead-Safe certified. Services include water damage restoration, mold remediation, fire damage restoration, storm damage restoration, sewage cleanup, contents restoration, crawl space encapsulation, and general contracting.
+HomeLyft Restoration Gulfport is an IICRC-certified firm serving Gulfport, Biloxi, Long Beach, Pass Christian, and communities across the Mississippi Gulf Coast since 2004 (license RO 2728). The company holds IICRC certifications in Water Damage Restoration (WRT), Applied Structural Drying (ASD), Mold Remediation (AMRT), and Fire and Smoke Restoration (FSRT), and is EPA Lead-Safe certified. Services include water damage restoration, mold remediation, fire damage restoration, storm damage restoration, sewage cleanup, contents restoration, crawl space encapsulation, and general contracting.
 
 ## Video Transcript
 

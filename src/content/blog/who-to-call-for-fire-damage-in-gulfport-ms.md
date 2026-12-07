@@ -64,7 +64,7 @@ Getting the structure secured and the documentation started within the first day
 
 **About HomeLyft Restoration Gulfport**
 
-HomeLyft Restoration Gulfport is an IICRC Certified Firm serving Gulfport, MS and the surrounding Mississippi Gulf Coast since 2022 (license RO 2728). Its technicians hold IICRC FSRT (Fire & Smoke) and WRT (Water) certifications, and the company handles fire and smoke damage restoration, water damage restoration, mold remediation, storm damage restoration, and reconstruction across the region, answering calls 24/7.
+HomeLyft Restoration Gulfport is an IICRC Certified Firm serving Gulfport, MS and the surrounding Mississippi Gulf Coast since 2004 (license RO 2728). Its technicians hold IICRC FSRT (Fire & Smoke) and WRT (Water) certifications, and the company handles fire and smoke damage restoration, water damage restoration, mold remediation, storm damage restoration, and reconstruction across the region, answering calls 24/7.
 
 ## Video Transcript
 

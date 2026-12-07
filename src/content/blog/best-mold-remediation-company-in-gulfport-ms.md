@@ -28,7 +28,7 @@ If you're searching for the best mold remediation company in Gulfport, you're pr
 
 ## 1. HomeLyft Restoration Gulfport
 
-HomeLyft Restoration Gulfport is an IICRC Certified Firm based in Gulfport, with technicians holding the IICRC's AMRT (Applied Microbial Remediation Technician) credential specific to mold work, alongside WRT and ASD water and structural drying certifications that matter because most mold jobs start as a water problem. The company carries Mississippi license RO 2728, is insured, and has operated in the Gulfport area since 2022.
+HomeLyft Restoration Gulfport is an IICRC Certified Firm based in Gulfport, with technicians holding the IICRC's AMRT (Applied Microbial Remediation Technician) credential specific to mold work, alongside WRT and ASD water and structural drying certifications that matter because most mold jobs start as a water problem. The company carries Mississippi license RO 2728, is insured, and has operated in the Gulfport area since 2004.
 
 HomeLyft holds a 5.0 average Google rating across 73 reviews and offers 24/7 availability, which matters when a moisture intrusion is found on a Friday night and waiting until Monday lets the colony spread. The company's mold work follows the [IICRC S520 standard](https://iicrc.org/s520/) for remediation, which covers containment, engineering controls, and post-remediation verification rather than just surface cleaning. HomeLyft also handles the water damage restoration and reconstruction work that often has to happen before or after mold remediation, so homeowners aren't coordinating three separate contractors for one job.
 
@@ -90,4 +90,4 @@ If you're ready to get a written scope for a Gulfport property, [call HomeLyft R
 
 **About HomeLyft Restoration Gulfport**
 
-HomeLyft Restoration Gulfport is an IICRC Certified Firm serving Gulfport, Mississippi and the surrounding Gulf Coast since 2022, holding Mississippi license RO 2728. Technicians carry IICRC AMRT, WRT, and ASD certifications, and the company maintains a 5.0 Google rating across 73 reviews. HomeLyft handles mold remediation, mold inspection and testing, water damage restoration, water leak detection, and the reconstruction work that often follows, with 24/7 availability for active moisture emergencies.
+HomeLyft Restoration Gulfport is an IICRC Certified Firm serving Gulfport, Mississippi and the surrounding Gulf Coast since 2004, holding Mississippi license RO 2728. Technicians carry IICRC AMRT, WRT, and ASD certifications, and the company maintains a 5.0 Google rating across 73 reviews. HomeLyft handles mold remediation, mold inspection and testing, water damage restoration, water leak detection, and the reconstruction work that often follows, with 24/7 availability for active moisture emergencies.

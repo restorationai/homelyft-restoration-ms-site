@@ -72,4 +72,4 @@ If you want a crew on the Coast that already builds its sewage cleanup process a
 
 **About HomeLyft Restoration Gulfport**
 
-Founded in 2022, the company is an IICRC Certified Firm (license RO 2728) based in Gulfport, MS, serving the Mississippi Gulf Coast including Biloxi, Ocean Springs, D'Iberville, Pascagoula, Bay St. Louis, and Waveland. Its crews handle sewage cleanup, biohazard cleanup, water damage restoration, and mold remediation across the region, operating on a 24/7 basis with a 5.0 average rating across 74 Google reviews.
+Founded in 2004, the company is an IICRC Certified Firm (license RO 2728) based in Gulfport, MS, serving the Mississippi Gulf Coast including Biloxi, Ocean Springs, D'Iberville, Pascagoula, Bay St. Louis, and Waveland. Its crews handle sewage cleanup, biohazard cleanup, water damage restoration, and mold remediation across the region, operating on a 24/7 basis with a 5.0 average rating across 74 Google reviews.

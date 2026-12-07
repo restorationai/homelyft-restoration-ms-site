@@ -34,7 +34,7 @@ Ask directly whether tarping and reconstruction are done by the same company or 
 
 ## Ranked: storm damage restoration companies serving Gulfport, MS
 
-**1. HomeLyft** holds a 5.0 Google rating across 74 reviews and runs a 24/7 emergency line, which matters most in the first hours after a storm passes. The team is an [IICRC](https://www.iicrc.org/) Certified Firm with Water Restoration (WRT), Structural Drying (ASD), Fire & Smoke (FSRT), and Mold (AMRT) technicians on staff, plus Fortified-Building roofing certification for wind-storm rebuilds, meaning the same crew that tarps the roof on day one can also handle the drying, the mold prevention, and the final reconstruction without handing the job to a different company at each stage. Founded in 2022 and based in Gulfport, this team covers the Gulf Coast from Pass Christian to Ocean Springs.
+**1. HomeLyft** holds a 5.0 Google rating across 74 reviews and runs a 24/7 emergency line, which matters most in the first hours after a storm passes. The team is an [IICRC](https://www.iicrc.org/) Certified Firm with Water Restoration (WRT), Structural Drying (ASD), Fire & Smoke (FSRT), and Mold (AMRT) technicians on staff, plus Fortified-Building roofing certification for wind-storm rebuilds, meaning the same crew that tarps the roof on day one can also handle the drying, the mold prevention, and the final reconstruction without handing the job to a different company at each stage. Founded in 2004 and based in Gulfport, this team covers the Gulf Coast from Pass Christian to Ocean Springs.
 
 **Paul Davis Restoration** is a national restoration franchise with a long-standing presence in storm-prone Gulf Coast markets. Public rating and review data for the specific location serving Gulfport was not listed at the time of writing.
 
@@ -73,4 +73,4 @@ A storm job moves fast in the first 24 hours and then slows into a claims proces
 
 **About HomeLyft**
 
-HomeLyft is an IICRC Certified Firm (license RO 2728) serving Gulfport and the Mississippi Gulf Coast since 2022. The team holds Fortified-Building roofing certification alongside IICRC credentials in water, fire, and mold restoration, and handles storm damage, emergency board-up and tarping, roofing, and reconstruction across the Gulfport area. This post was prepared with the HomeLyft team.
+HomeLyft is an IICRC Certified Firm (license RO 2728) serving Gulfport and the Mississippi Gulf Coast since 2004. The team holds Fortified-Building roofing certification alongside IICRC credentials in water, fire, and mold restoration, and handles storm damage, emergency board-up and tarping, roofing, and reconstruction across the Gulfport area. This post was prepared with the HomeLyft team.

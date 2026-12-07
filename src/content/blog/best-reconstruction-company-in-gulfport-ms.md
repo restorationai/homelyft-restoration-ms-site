@@ -32,7 +32,7 @@ Gulfport sits on the Mississippi Gulf Coast, where tropical storms, hurricane ba
 
 HomeLyft Restoration Gulfport combines IICRC-certified mitigation with in-house general contracting, so the same company that dries out a structure also rebuilds it. That continuity matters on reconstruction jobs because the rebuild scope depends directly on what the mitigation crew documented during demo.
 
-The company holds Mississippi contractor license RO 2728 and carries a 5.0 Google rating from 75 reviews, a review volume that reflects consistent work across the Gulfport market since the company's 2022 founding. Its technicians carry IICRC credentials across water (WRT), structural drying (ASD), fire and smoke (FSRT), and mold (AMRT), plus EPA Lead-Safe certification and Fortified Building Roofing wind-storm certification, which matters directly for Gulf Coast reconstruction work that touches older housing stock and storm-rated roofing.
+The company holds Mississippi contractor license RO 2728 and carries a 5.0 Google rating from 75 reviews, a review volume that reflects consistent work across the Gulfport market since the company's 2004 founding. Its technicians carry IICRC credentials across water (WRT), structural drying (ASD), fire and smoke (FSRT), and mold (AMRT), plus EPA Lead-Safe certification and Fortified Building Roofing wind-storm certification, which matters directly for Gulf Coast reconstruction work that touches older housing stock and storm-rated roofing.
 
 Because HomeLyft operates 24/7, a homeowner can report active damage (a leaking roof during a storm, a fire overnight) and get mitigation started before the reconstruction scope is even written, which protects both the structure and the insurance claim.
 
@@ -81,7 +81,7 @@ If part of your Gulfport home needs to come down to the studs and go back up rig
 
 **About HomeLyft Restoration Gulfport**
 
-HomeLyft Restoration Gulfport is an IICRC Certified Firm based in Gulfport, Mississippi, serving the Gulf Coast since 2022 under contractor license RO 2728. The company's technicians hold IICRC certifications in water restoration, structural drying, fire and smoke restoration, and mold remediation, alongside EPA Lead-Safe and Fortified Building Roofing credentials. HomeLyft handles reconstruction, general contracting, roofing, water and fire damage restoration, mold remediation, and related storm-recovery services across Gulfport and the surrounding Mississippi Gulf Coast, with 24/7 emergency response.
+HomeLyft Restoration Gulfport is an IICRC Certified Firm based in Gulfport, Mississippi, serving the Gulf Coast since 2004 under contractor license RO 2728. The company's technicians hold IICRC certifications in water restoration, structural drying, fire and smoke restoration, and mold remediation, alongside EPA Lead-Safe and Fortified Building Roofing credentials. HomeLyft handles reconstruction, general contracting, roofing, water and fire damage restoration, mold remediation, and related storm-recovery services across Gulfport and the surrounding Mississippi Gulf Coast, with 24/7 emergency response.
 
 ## Video Transcript
 

@@ -76,7 +76,7 @@ This kind of call rarely happens on a good day. Having the right questions ready
 
 **About HomeLyft Restoration Gulfport**
 
-HomeLyft Restoration Gulfport is an IICRC Certified Firm serving Gulfport and the Mississippi Gulf Coast since 2022 (license RO 2728), with OSHA-trained technicians and 24/7 availability. The team, including author Terry Robinson, handles biohazard and trauma scene cleanup, water damage restoration, mold remediation, fire and smoke restoration, and sewage cleanup across Gulfport, Biloxi, Ocean Springs, D'Iberville, Pascagoula, Bay St. Louis, and Waveland.
+HomeLyft Restoration Gulfport is an IICRC Certified Firm serving Gulfport and the Mississippi Gulf Coast since 2004 (license RO 2728), with OSHA-trained technicians and 24/7 availability. The team, including author Terry Robinson, handles biohazard and trauma scene cleanup, water damage restoration, mold remediation, fire and smoke restoration, and sewage cleanup across Gulfport, Biloxi, Ocean Springs, D'Iberville, Pascagoula, Bay St. Louis, and Waveland.
 
 **Need help now?** [Call HomeLyft Restoration Gulfport at (228) 284-5200](tel:+12282845200).
 

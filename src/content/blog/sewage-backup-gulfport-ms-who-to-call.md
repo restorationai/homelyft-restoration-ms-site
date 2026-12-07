@@ -63,4 +63,4 @@ Every backup is different, and the only way to know the real scope is a written 
 
 **About HomeLyft Restoration Gulfport**
 
-The company is an IICRC Certified Firm (license RO 2728), founded in 2022, serving Gulfport and the Mississippi Gulf Coast including Biloxi, Ocean Springs, D'Iberville, and Pascagoula. It holds IICRC Water Restoration Technician and Applied Structural Drying certifications and runs a 24/7 line, handling sewage cleanup, water damage restoration, mold remediation, and odor removal across the Coast, with a current Google rating of 5.0 across 74 reviews.
+The company is an IICRC Certified Firm (license RO 2728), founded in 2004, serving Gulfport and the Mississippi Gulf Coast including Biloxi, Ocean Springs, D'Iberville, and Pascagoula. It holds IICRC Water Restoration Technician and Applied Structural Drying certifications and runs a 24/7 line, handling sewage cleanup, water damage restoration, mold remediation, and odor removal across the Coast, with a current Google rating of 5.0 across 74 reviews.

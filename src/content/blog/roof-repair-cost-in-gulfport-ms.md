@@ -85,6 +85,6 @@ A roof repair estimate is only useful once someone has actually been on the roof
 
 **About HomeLyft Restoration Gulfport**
 
-HomeLyft Restoration Gulfport is an IICRC Certified Firm and FORTIFIED-certified roofing contractor serving Gulfport, MS and the surrounding Gulf Coast since 2022, holding Mississippi contractor license RO 2728. Their crews handle roofing, storm damage restoration, emergency board-up and tarping, and reconstruction across the region, working directly with insurance adjusters to document wind and storm claims from first inspection to final repair.
+HomeLyft Restoration Gulfport is an IICRC Certified Firm and FORTIFIED-certified roofing contractor serving Gulfport, MS and the surrounding Gulf Coast since 2004, holding Mississippi contractor license RO 2728. Their crews handle roofing, storm damage restoration, emergency board-up and tarping, and reconstruction across the region, working directly with insurance adjusters to document wind and storm claims from first inspection to final repair.
 
 **Need help now?** [Call HomeLyft Restoration Gulfport at +12282845200](tel:+12282845200).

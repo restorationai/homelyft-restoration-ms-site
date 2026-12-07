@@ -102,7 +102,7 @@ If you need emergency tarping or storm damage assessment in D'Iberville, HomeLyf
 
 **About HomeLyft Restoration Gulfport**
 
-HomeLyft Restoration Gulfport is an IICRC-certified firm serving D'Iberville, Gulfport, Biloxi, and the surrounding Mississippi Gulf Coast since 2022 (license RO 2728). Their services include storm damage restoration, emergency board-up and tarping, water damage restoration, mold remediation, fire damage restoration, sewage cleanup, and general contracting. The company is FORTIFIED-Building-Roofing-MS-Windstorm certified, EPA Lead-Safe certified, and available 24/7 for emergency response.
+HomeLyft Restoration Gulfport is an IICRC-certified firm serving D'Iberville, Gulfport, Biloxi, and the surrounding Mississippi Gulf Coast since 2004 (license RO 2728). Their services include storm damage restoration, emergency board-up and tarping, water damage restoration, mold remediation, fire damage restoration, sewage cleanup, and general contracting. The company is FORTIFIED-Building-Roofing-MS-Windstorm certified, EPA Lead-Safe certified, and available 24/7 for emergency response.
 
 ## Video Transcript
 

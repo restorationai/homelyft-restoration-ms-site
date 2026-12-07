@@ -73,4 +73,4 @@ If you're staring at wet drywall after the last storm and aren't sure whether it
 
 **About HomeLyft Restoration Gulfport**
 
-HomeLyft is an IICRC Certified Firm (license RO 2728) based in Gulfport, Mississippi, founded in 2022. Its crews hold IICRC certifications in water damage (WRT), structural drying (ASD), mold remediation (AMRT), and fire and smoke (FSRT), and the company handles storm damage restoration, mold remediation, water damage restoration, and board-up and tarping across the Mississippi Gulf Coast, answering calls 24/7.
+HomeLyft is an IICRC Certified Firm (license RO 2728) based in Gulfport, Mississippi, founded in 2004. Its crews hold IICRC certifications in water damage (WRT), structural drying (ASD), mold remediation (AMRT), and fire and smoke (FSRT), and the company handles storm damage restoration, mold remediation, water damage restoration, and board-up and tarping across the Mississippi Gulf Coast, answering calls 24/7.

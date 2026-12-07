@@ -89,6 +89,6 @@ HomeLyft Restoration Gulfport handles emergency tarping, water extraction, debri
 
 **About HomeLyft Restoration Gulfport**
 
-HomeLyft Restoration Gulfport is an IICRC Certified Firm serving Gulfport, MS and the surrounding Mississippi Gulf Coast since 2022 (license RO 2728). The crew holds IICRC WRT and ASD water restoration certifications along with Fortified Building Roofing MS Windstorm certification, and operates 24/7 for storm damage restoration, emergency board-up and tarping, water damage restoration, and reconstruction across Harrison County and neighboring communities.
+HomeLyft Restoration Gulfport is an IICRC Certified Firm serving Gulfport, MS and the surrounding Mississippi Gulf Coast since 2004 (license RO 2728). The crew holds IICRC WRT and ASD water restoration certifications along with Fortified Building Roofing MS Windstorm certification, and operates 24/7 for storm damage restoration, emergency board-up and tarping, water damage restoration, and reconstruction across Harrison County and neighboring communities.
 
 **Need help now?** [Call HomeLyft Restoration Gulfport at +12282845200](tel:+12282845200).

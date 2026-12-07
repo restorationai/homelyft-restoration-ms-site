@@ -83,7 +83,7 @@ For a backup that's still active or already soaking into flooring, the next step
 
 **About HomeLyft Restoration Gulfport**
 
-This guide was prepared with HomeLyft Restoration Gulfport's restoration team, led by Terry Robinson. HomeLyft Restoration Gulfport is an IICRC Certified Firm (license RO 2728) serving Gulfport and the Mississippi Gulf Coast since 2022, with technicians holding WRT and ASD certifications for water and structural drying work. The company handles sewage cleanup, water damage restoration, odor removal, and reconstruction across the region, and operates on a 24/7 basis.
+This guide was prepared with HomeLyft Restoration Gulfport's restoration team, led by Terry Robinson. HomeLyft Restoration Gulfport is an IICRC Certified Firm (license RO 2728) serving Gulfport and the Mississippi Gulf Coast since 2004, with technicians holding WRT and ASD certifications for water and structural drying work. The company handles sewage cleanup, water damage restoration, odor removal, and reconstruction across the region, and operates on a 24/7 basis.
 
 **Need help now?** [Call HomeLyft Restoration Gulfport at +12282845200](tel:+12282845200).
 

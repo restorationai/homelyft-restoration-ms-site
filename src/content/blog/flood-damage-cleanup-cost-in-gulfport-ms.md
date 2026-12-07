@@ -85,7 +85,7 @@ If floodwater got into your Gulfport home, the first call matters more than the 
 
 **About HomeLyft Restoration Gulfport**
 
-HomeLyft Restoration Gulfport is an IICRC Certified Firm serving Gulfport and the Mississippi Gulf Coast since 2022 (contractor license RO 2728). Its technicians hold IICRC Water Damage Restoration (WRT) and Applied Structural Drying (ASD) certifications and handle water damage restoration, flood damage cleanup, sewage cleanup, and storm damage restoration across the region, operating 24/7 for emergency response.
+HomeLyft Restoration Gulfport is an IICRC Certified Firm serving Gulfport and the Mississippi Gulf Coast since 2004 (contractor license RO 2728). Its technicians hold IICRC Water Damage Restoration (WRT) and Applied Structural Drying (ASD) certifications and handle water damage restoration, flood damage cleanup, sewage cleanup, and storm damage restoration across the region, operating 24/7 for emergency response.
 
 ## Video Transcript
 

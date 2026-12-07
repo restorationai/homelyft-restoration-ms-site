@@ -64,4 +64,4 @@ Once the roof is tarped and the claim is moving, the scramble is over. The next 
 
 **About HomeLyft Restoration Gulfport**
 
-HomeLyft Restoration Gulfport is an IICRC Certified Firm (license RO 2728) serving Gulfport and the Mississippi Gulf Coast since 2022, with crews holding Fortified-Building roofing certification for wind-storm repairs. The company handles storm damage restoration, emergency board-up and tarping, roofing, and reconstruction, answering emergency calls 24/7 at (228) 284-5200.
+HomeLyft Restoration Gulfport is an IICRC Certified Firm (license RO 2728) serving Gulfport and the Mississippi Gulf Coast since 2004, with crews holding Fortified-Building roofing certification for wind-storm repairs. The company handles storm damage restoration, emergency board-up and tarping, roofing, and reconstruction, answering emergency calls 24/7 at (228) 284-5200.

@@ -50,7 +50,7 @@ export const brand = {
   // real Google hours, else none.
   available247: true,
   openingHoursSpec: [{"days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "00:00", "closes": "23:59"}] as { days: string[]; opens: string; closes: string }[],
-  foundedYear: "2022",
+  foundedYear: "2004",
   primaryCity: "Gulfport",
   primaryState: "MS",
   // SERVICE REGION (Santino 2026-11-19): multi-metro clients name the region

@@ -78,6 +78,6 @@ Getting your home properly dried, disinfected, and documented now is what keeps 
 
 **About HomeLyft Restoration Gulfport**
 
-This post was written with the HomeLyft Restoration Gulfport team, led by Terry Robinson. HomeLyft Restoration Gulfport is an IICRC Certified Firm serving Gulfport and the Mississippi Gulf Coast since 2022, holding Mississippi license RO 2728. The company's technicians carry IICRC WRT, ASD, FSRT, and AMRT training along with OSHA safety training, and the crew handles water damage restoration, storm damage restoration, sewage cleanup, and biohazard cleanup across Jackson, Harrison, and Hancock counties, available 24/7 for emergency response.
+This post was written with the HomeLyft Restoration Gulfport team, led by Terry Robinson. HomeLyft Restoration Gulfport is an IICRC Certified Firm serving Gulfport and the Mississippi Gulf Coast since 2004, holding Mississippi license RO 2728. The company's technicians carry IICRC WRT, ASD, FSRT, and AMRT training along with OSHA safety training, and the crew handles water damage restoration, storm damage restoration, sewage cleanup, and biohazard cleanup across Jackson, Harrison, and Hancock counties, available 24/7 for emergency response.
 
 **Need help now?** [Call HomeLyft Restoration Gulfport at +12282845200](tel:+12282845200).

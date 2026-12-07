@@ -62,6 +62,6 @@ Get a [fire damage](/services/fire-damage-restoration/) assessment scheduled as 
 
 **About HomeLyft Restoration Gulfport**
 
-The company is an IICRC Certified Firm (FSRT certified for fire and smoke restoration, license RO 2728) serving Gulfport, Mississippi since 2022. Crews handle fire, smoke, odor, water, storm, mold, and reconstruction work across the Mississippi Gulf Coast, and the business holds a 5.0 Google rating across 64 reviews.
+The company is an IICRC Certified Firm (FSRT certified for fire and smoke restoration, license RO 2728) serving Gulfport, Mississippi since 2004. Crews handle fire, smoke, odor, water, storm, mold, and reconstruction work across the Mississippi Gulf Coast, and the business holds a 5.0 Google rating across 64 reviews.
 
 **Need help now?** [Call HomeLyft Restoration Gulfport at +12282845200](tel:+12282845200).

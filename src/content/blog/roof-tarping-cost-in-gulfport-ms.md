@@ -77,4 +77,4 @@ If your roof is actively leaking and the storm hasn't fully cleared, get people 
 
 **About HomeLyft Restoration Gulfport**
 
-HomeLyft Restoration Gulfport is an IICRC Certified Firm serving Gulfport, MS and the surrounding Gulf Coast since 2022, holding Mississippi license RO 2728. Their crews handle emergency board-up and tarping, roofing, storm damage restoration, and water, fire, mold, and reconstruction work across Harrison, Jackson, and Hancock counties, with 24/7 emergency dispatch.
+HomeLyft Restoration Gulfport is an IICRC Certified Firm serving Gulfport, MS and the surrounding Gulf Coast since 2004, holding Mississippi license RO 2728. Their crews handle emergency board-up and tarping, roofing, storm damage restoration, and water, fire, mold, and reconstruction work across Harrison, Jackson, and Hancock counties, with 24/7 emergency dispatch.

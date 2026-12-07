@@ -66,4 +66,4 @@ If you're standing in front of visible growth right now, the fastest path forwar
 
 **About HomeLyft Restoration Gulfport**
 
-HomeLyft Restoration Gulfport is an IICRC Certified Firm serving Gulfport and the Mississippi Gulf Coast since 2022, holding IICRC AMRT mold remediation and WRT water restoration credentials, Mississippi contractor license RO 2728, and 24/7 availability. The company handles mold remediation, mold inspection, water damage restoration, crawl space encapsulation, and related reconstruction services across Gulfport, Biloxi, and surrounding Harrison and Jackson County communities.
+HomeLyft Restoration Gulfport is an IICRC Certified Firm serving Gulfport and the Mississippi Gulf Coast since 2004, holding IICRC AMRT mold remediation and WRT water restoration credentials, Mississippi contractor license RO 2728, and 24/7 availability. The company handles mold remediation, mold inspection, water damage restoration, crawl space encapsulation, and related reconstruction services across Gulfport, Biloxi, and surrounding Harrison and Jackson County communities.
