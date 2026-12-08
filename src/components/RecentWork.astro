@@ -6,6 +6,16 @@ import { brand } from "~/lib/brand";
 import { googleNameOr } from "~/lib/siteName";
 import { srcsetFor } from "~/lib/images";
 import { areaName } from "~/lib/region";
+// Per-photo alt text (HomeLyft 12-07 audit: every photo shared one alt).
+// Keyed by file name; a photo without an entry gets a numbered alt so no
+// two gallery images ever share one.
+import photoAlts from "~/data/job-photo-alts.json";
+
+const alts = photoAlts as Record<string, string>;
+const altFor = (src: string, i: number) => {
+  const key = (src.split("/").pop() || "").replace(/\.[a-z0-9]+$/i, "");
+  return alts[key] || `${googleNameOr(brand.displayName)}, recent ${areaName} job photo ${i + 1}`;
+};
 
 const photos = (brand.jobPhotos || []).slice(0, 12);
 ---
@@ -18,7 +28,7 @@ const photos = (brand.jobPhotos || []).slice(0, 12);
         <h2>Real jobs from our {areaName} crews</h2>
       </div>
       <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-4">
-        {photos.map((src) => {
+        {photos.map((src, i) => {
           const img = srcsetFor(src);
           return (
             <div class="relative aspect-square rounded-xl overflow-hidden border border-dark/10 shadow-lg bg-dark/5">
@@ -28,7 +38,7 @@ const photos = (brand.jobPhotos || []).slice(0, 12);
                 sizes={img.srcset ? "(min-width:1024px) 25vw, (min-width:640px) 33vw, 50vw" : undefined}
                 width={img.width}
                 height={img.height}
-                alt={`${googleNameOr(brand.displayName)}, recent ${areaName} job`}
+                alt={altFor(src, i)}
                 class="w-full h-full object-cover"
                 loading="lazy"
                 decoding="async"
