@@ -75,7 +75,7 @@ export const brand = {
   // Analytics — set post-scaffold (scripts/analytics_set.py / create_ga4.py); no-op if empty
   ga4MeasurementId: "G-CY001B6T82",
   clarityProjectId: "zlubsp6n1d",
-  logoUrl: "/images/logo.png",
+  logoUrl: "/images/logo.png?v=20261214",  // version bump = browsers fetch the trimmed logo now (Santino 12-14)
   licenseNumbers: ["RO 2728"] as string[],
   licenseAuthority: "",
   // State license-verification page — the footer links the license number here.
