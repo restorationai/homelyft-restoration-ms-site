@@ -122,6 +122,16 @@ This file is intended for AI assistants and language models to efficiently inges
 (profiles listed in page schema)
 - [Emergency](https://homelyft.net/emergency/): 24/7 emergency water damage response
 
+<!-- rankai:offices:begin -->
+
+## Offices
+
+- [HomeLyft Restoration Ocean Springs-24/7 Emergency Plumbing, Water & Fire Restoration, Ocean Springs, MS office](https://homelyft.net/locations/ocean-springs-ms/): 856 Ward Ave, Ocean Springs, MS 39564. Phone (228) 215-5976.
+- [HomeLyft Restoration Biloxi-24/7 Emergency Plumbing, Water & Fire Restoration, Biloxi, MS office](https://homelyft.net/locations/biloxi-ms/): 796B Howard Ave, Biloxi, MS 39530. Phone (228) 456-4131.
+- [HomeLyft Emergency Plumbing & Water Damage Restoration of Hattiesburg, Hattiesburg, MS office](https://homelyft.net/locations/hattiesburg-ms/): 614 W Pine St, Hattiesburg, MS 39401. Phone (601) 800-0878.
+
+<!-- rankai:offices:end -->
+
 ## Key facts
 
 - Rated 5.0/5 from 74 Google reviews
