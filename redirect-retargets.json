@@ -65,12 +65,6 @@
   "why": "dead-target heal (backfill)",
   "at": "2026-10-03"
  },
- "/service-areas/laurel-ms/water-cleanup": {
-  "planned": "/service-areas/laurel-ms/emergency-water-removal/",
-  "now": "/service-areas/laurel-ms/water-damage-restoration/",
-  "why": "dead-target heal (backfill)",
-  "at": "2026-10-03"
- },
  "/service-areas/leakesville-ms/water-cleanup": {
   "planned": "/service-areas/leakesville-ms/emergency-water-removal/",
   "now": "/service-areas/leakesville-ms/water-damage-restoration/",

@@ -655,8 +655,8 @@
 /service-areas/kiln-ms/water-cleanup/ /service-areas/kiln-ms/emergency-water-removal/ 301
 /service-areas/latimer-ms/water-cleanup /service-areas/latimer-ms/water-damage-restoration/ 301
 /service-areas/latimer-ms/water-cleanup/ /service-areas/latimer-ms/water-damage-restoration/ 301
-/service-areas/laurel-ms/water-cleanup /service-areas/laurel-ms/water-damage-restoration/ 301
-/service-areas/laurel-ms/water-cleanup/ /service-areas/laurel-ms/water-damage-restoration/ 301
+/service-areas/laurel-ms/water-cleanup /service-areas/laurel-ms/emergency-water-removal/ 301
+/service-areas/laurel-ms/water-cleanup/ /service-areas/laurel-ms/emergency-water-removal/ 301
 /service-areas/leakesville-ms/water-cleanup /service-areas/leakesville-ms/water-damage-restoration/ 301
 /service-areas/leakesville-ms/water-cleanup/ /service-areas/leakesville-ms/water-damage-restoration/ 301
 /service-areas/long-beach-ms/water-cleanup /service-areas/long-beach-ms/emergency-water-removal/ 301
