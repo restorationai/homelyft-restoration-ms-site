@@ -743,6 +743,10 @@
   "modified": "2026-12-14",
   "published": "2026-08-01"
  },
+ "/service-areas/diamondhead-ms/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
+ },
  "/service-areas/diamondhead-ms/sewage-cleanup/": {
   "modified": "2026-12-14",
   "published": "2026-08-01"
@@ -862,6 +866,10 @@
  "/service-areas/ellisville-ms/post-construction-cleaning/": {
   "modified": "2026-12-14",
   "published": "2026-08-01"
+ },
+ "/service-areas/ellisville-ms/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
  },
  "/service-areas/ellisville-ms/sewage-cleanup/": {
   "modified": "2026-12-14",
@@ -1190,6 +1198,10 @@
  "/service-areas/hattiesburg-ms/post-construction-cleaning/": {
   "modified": "2026-12-14",
   "published": "2026-08-01"
+ },
+ "/service-areas/hattiesburg-ms/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
  },
  "/service-areas/hattiesburg-ms/sewage-cleanup/": {
   "modified": "2026-12-14",
@@ -1603,6 +1615,10 @@
   "modified": "2026-12-14",
   "published": "2026-08-01"
  },
+ "/service-areas/laurel-ms/emergency-water-removal/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-30"
+ },
  "/service-areas/laurel-ms/fire-damage-restoration/": {
   "modified": "2026-12-14",
   "published": "2026-08-01"
@@ -1623,6 +1639,10 @@
   "modified": "2026-12-14",
   "published": "2026-08-01"
  },
+ "/service-areas/laurel-ms/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
+ },
  "/service-areas/laurel-ms/sewage-cleanup/": {
   "modified": "2026-12-14",
   "published": "2026-08-01"
@@ -1642,6 +1662,10 @@
  "/service-areas/laurel-ms/water-damage-restoration/": {
   "modified": "2026-12-14",
   "published": "2026-08-01"
+ },
+ "/service-areas/laurel-ms/water-leak-detection/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
  },
  "/service-areas/leakesville-ms/": {
   "modified": "2026-12-14",
@@ -1754,6 +1778,10 @@
  "/service-areas/long-beach-ms/reconstruction/": {
   "modified": "2026-12-14",
   "published": "2026-09-30"
+ },
+ "/service-areas/long-beach-ms/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
  },
  "/service-areas/long-beach-ms/sewage-cleanup/": {
   "modified": "2026-12-14",
@@ -2143,6 +2171,18 @@
   "modified": "2026-12-14",
   "published": "2026-08-01"
  },
+ "/service-areas/nicholson-ms/": {
+  "modified": "2026-12-15",
+  "published": "2026-08-01"
+ },
+ "/service-areas/nicholson-ms/storm-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-08-01"
+ },
+ "/service-areas/nicholson-ms/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-08-01"
+ },
  "/service-areas/ocean-springs-ms/": {
   "modified": "2026-12-14",
   "published": "2026-08-01"
@@ -2194,6 +2234,10 @@
  "/service-areas/ocean-springs-ms/reconstruction/": {
   "modified": "2026-12-14",
   "published": "2026-09-30"
+ },
+ "/service-areas/ocean-springs-ms/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
  },
  "/service-areas/ocean-springs-ms/sewage-cleanup/": {
   "modified": "2026-12-14",
@@ -2471,6 +2515,10 @@
   "modified": "2026-12-14",
   "published": "2026-08-01"
  },
+ "/service-areas/pearlington-ms/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
+ },
  "/service-areas/pearlington-ms/sewage-cleanup/": {
   "modified": "2026-12-14",
   "published": "2026-08-01"
@@ -2594,6 +2642,10 @@
  "/service-areas/picayune-ms/post-construction-cleaning/": {
   "modified": "2026-12-14",
   "published": "2026-08-01"
+ },
+ "/service-areas/picayune-ms/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
  },
  "/service-areas/picayune-ms/sewage-cleanup/": {
   "modified": "2026-12-14",
@@ -2849,6 +2901,26 @@
  },
  "/service-areas/saucier-ms/water-damage-restoration/": {
   "modified": "2026-12-14",
+  "published": "2026-08-01"
+ },
+ "/service-areas/sharon-ms/": {
+  "modified": "2026-12-15",
+  "published": "2026-08-01"
+ },
+ "/service-areas/sharon-ms/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/sharon-ms/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-08-01"
+ },
+ "/service-areas/soso-ms/": {
+  "modified": "2026-12-15",
+  "published": "2026-08-01"
+ },
+ "/service-areas/soso-ms/water-damage-restoration/": {
+  "modified": "2026-12-15",
   "published": "2026-08-01"
  },
  "/service-areas/st-martin-ms/": {
@@ -3270,6 +3342,10 @@
  "/services/emergency-board-up-tarping/": {
   "modified": "2026-12-14",
   "published": "2026-08-01"
+ },
+ "/services/emergency-plumbing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-30"
  },
  "/services/emergency-water-removal/": {
   "modified": "2026-12-14",
