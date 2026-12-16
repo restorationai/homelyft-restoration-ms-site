@@ -14,8 +14,7 @@
   ],
   "burst-pipe-repair": [
     "Burst Pipe Cleanup",
-    "Burst Pipe Plumber",
-    "Emergency Plumbing Repair"
+    "Burst Pipe Plumber"
   ],
   "carpet-cleaning": [
     "Carpet & Upholstery Cleaning"
@@ -27,6 +26,10 @@
     "Emergency Board-up",
     "Emergency Tarping",
     "Roof Tarping"
+  ],
+  "emergency-plumbing": [
+    "Emergency Plumber",
+    "Emergency Plumbing Repair"
   ],
   "emergency-water-removal": [
     "24/7 Emergency Water Cleanup",

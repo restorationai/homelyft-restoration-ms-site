@@ -28,11 +28,11 @@ main_city: "Gulfport"
 main_state: "MS"
 services: ["fire-damage-restoration", "reconstruction", "water-damage-restoration", "sewage-cleanup", "storm-damage-restoration", "biohazard-cleanup", "asbestos-abatement", "carpet-cleaning", "contents-restoration", "crawl-space-encapsulation", "emergency-board-up-tarping", "general-contracting", "lead-paint-abatement", "mold-remediation", "odor-removal", "post-construction-cleaning", "roofing", "smoke-damage-restoration", "trauma-scene-cleanup", "upholstery-cleaning", "water-leak-detection"]
 nearby_areas: [{"slug": "petal-ms", "city": "Petal", "state": "MS", "miles": 5.7}, {"slug": "rawls-springs-ms", "city": "Rawls Springs", "state": "MS", "miles": 6.3}, {"slug": "eastabuchie-ms", "city": "Eastabuchie", "state": "MS", "miles": 8.3}, {"slug": "moselle-ms", "city": "Moselle", "state": "MS", "miles": 13.8}, {"slug": "ellisville-ms", "city": "Ellisville", "state": "MS", "miles": 20.8}, {"slug": "ovett-ms", "city": "Ovett", "state": "MS", "miles": 21.3}, {"slug": "lumberton-ms", "city": "Lumberton", "state": "MS", "miles": 22.7}, {"slug": "laurel-ms", "city": "Laurel", "state": "MS", "miles": 28.4}]
-served_area_slugs: ["hattiesburg-ms"]
+served_area_slugs: ["hattiesburg-ms", "eastabuchie-ms", "petal-ms", "rawls-springs-ms", "leakesville-ms", "state-line-ms", "ellisville-ms", "laurel-ms", "moselle-ms", "ovett-ms", "sandersville-ms", "soso-ms", "sharon-ms"]
 internal_links: []
 breadcrumb: [{"name": "Home", "url": "/"}, {"name": "Service Areas", "url": "/service-areas/"}, {"name": "Hattiesburg, MS Office"}]
 faq: []
-generated_at: "2026-12-15T16:58:59.175396+00:00"
+generated_at: "2026-12-15T20:24:09.324474+00:00"
 ---
 This is the Hattiesburg, MS office of HomeLyft Restoration Gulfport, doing business here as HomeLyft Emergency Plumbing & Water Damage Restoration of Hattiesburg. You can find us at 614 W Pine St, Hattiesburg, MS 39401, and the office's direct line is [(601) 800-0878](tel:+16018000878).
 
