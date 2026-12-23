@@ -38,8 +38,8 @@ export const brand = {
   // keep the canonical NAP number above — humans dial the tracked line,
   // Google sees consistent NAP. Empty = feature off (default at scaffold;
   // filled by the call-tracking provisioning step).
-  trackingPhone: "(228) 900-9718",
-  trackingPhoneRaw: "+12289009718",
+  trackingPhone: "(855) 686-6202",
+  trackingPhoneRaw: "+18556866202",
   email: "info@homelyft.net",
   hours: "24/7",
   // AVAILABILITY 24/7 (Santino 2026-11-21, scripts/availability.py): calls are
