@@ -15,7 +15,7 @@ display_name: "HomeLyft Restoration Biloxi-24/7 Emergency Plumbing, Water & Fire
 street: "796B Howard Ave"
 city: "Biloxi"
 state: "MS"
-zip: "39530"
+zip: null
 phone: "+12284564131"
 phone_display: "(228) 456-4131"
 lat: 30.3954269
@@ -32,9 +32,9 @@ served_area_slugs: ["biloxi-ms"]
 internal_links: []
 breadcrumb: [{"name": "Home", "url": "/"}, {"name": "Service Areas", "url": "/service-areas/"}, {"name": "Biloxi, MS Office"}]
 faq: []
-generated_at: "2026-12-15T16:58:59.032412+00:00"
+generated_at: "2026-12-24T15:23:39.795037+00:00"
 ---
-This is the Biloxi, MS office of HomeLyft Restoration Gulfport, doing business here as HomeLyft Restoration Biloxi-24/7 Emergency Plumbing, Water & Fire Restoration. You can find us at 796B Howard Ave, Biloxi, MS 39530, and the office's direct line is [(228) 456-4131](tel:+12284564131).
+This is the Biloxi, MS office of HomeLyft Restoration Gulfport, doing business here as HomeLyft Restoration Biloxi-24/7 Emergency Plumbing, Water & Fire Restoration. You can find us at 796B Howard Ave, Biloxi, MS, and the office's direct line is [(228) 456-4131](tel:+12284564131).
 
 The Biloxi line is answered 24 hours a day, 7 days a week, so a call about water, fire, mold or storm damage reaches our team at any hour.
 
