@@ -40,7 +40,9 @@
    }
   ],
   "heroImageUrl": "/images/hero-bg.webp",
-  "featureImageUrl": "/images/services/water-damage-restoration.webp"
+  "featureImageUrl": "/images/services/water-damage-restoration.webp",
+  "supportImageUrl": "/images/team.webp",
+  "closingImageUrl": "/images/services.webp"
  },
  {
   "slug": "fire-damage-restoration-gulfport-ms",
@@ -83,6 +85,8 @@
    }
   ],
   "heroImageUrl": "/images/hero-bg.webp",
-  "featureImageUrl": "/images/services/fire-damage-restoration.webp"
+  "featureImageUrl": "/images/services/fire-damage-restoration.webp",
+  "supportImageUrl": "/images/team.webp",
+  "closingImageUrl": "/images/services.webp"
  }
 ]
